@@ -1,0 +1,959 @@
+2026-06-10 03:22:06,120 | INFO | [AlertManager] Loaded 7596 alerts from C:\Users\ARRINI\OneDrive\Desktop\files\alerts\alerts.json
+2026-06-10 03:22:06,121 | INFO | Loaded 7596 persisted alerts from disk.
+2026-06-10 03:36:42,010 | INFO | Loading NSL-KDD train: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTrain+.txt
+2026-06-10 03:36:42,821 | INFO | [NSL-KDD train] Loaded 125973 rows × 43 columns
+2026-06-10 03:36:42,823 | INFO | Loading NSL-KDD test: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTest+.txt
+2026-06-10 03:36:42,959 | INFO | [NSL-KDD test] Loaded 22544 rows × 43 columns
+2026-06-10 03:36:43,101 | INFO | NSL-KDD ready. Train: (125973, 42) | Test: (22544, 42)
+2026-06-10 03:36:43,119 | INFO | Fitting preprocessor on 125973 samples …
+2026-06-10 03:36:43,187 | INFO | Numeric: 38 | Categorical: 3
+2026-06-10 03:37:54,253 | INFO | [Outliers] Removed 77688 (61.67%)
+2026-06-10 03:37:59,289 | INFO | [Balancing] SMOTE | Before: {np.int64(0): np.int64(23293), np.int64(1): np.int64(24992)} | After: {np.int64(0): np.int64(24992), np.int64(1): np.int64(24992)}
+2026-06-10 03:37:59,290 | INFO | X_train: (49984, 20) | X_test: (22544, 20)
+2026-06-10 03:37:59,291 | INFO | y_train: 0=24992  1=24992
+2026-06-10 03:37:59,554 | INFO | [random_forest] Acc=71.59% | Prec=97.73% | Rec=51.28% | F1=67.27% | FPR=1.58% | AUC=0.9177
+2026-06-10 03:37:59,619 | INFO | [svm] Acc=70.26% | Prec=76.77% | Rec=68.47% | F1=72.38% | FPR=27.38% | AUC=0.7357
+2026-06-10 03:37:59,736 | INFO | [mlp] Acc=75.84% | Prec=97.00% | Rec=59.39% | F1=73.67% | FPR=2.43% | AUC=0.8890
+2026-06-10 03:37:59,736 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-10 03:37:59,755 | WARNING | [AttackCLF] Not found: C:\Users\ARRINI\OneDrive\Desktop\files\models\attack_type_clf_nsl_kdd.joblib – fallback will be used.
+2026-06-10 03:37:59,755 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:37:59,755 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-10 03:37:59,770 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:09,099 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:10,182 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:11,552 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:12,853 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:14,191 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:15,554 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:16,821 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:18,124 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:19,430 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:20,710 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:22,002 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:23,275 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:24,613 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:26,012 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:27,369 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:28,827 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:30,186 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:31,506 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:32,997 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:34,354 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:35,829 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:37,318 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:38,721 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:40,139 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:41,638 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:43,008 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:44,325 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:45,608 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:46,963 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:48,280 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:49,686 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:51,200 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:52,493 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:53,888 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:55,344 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:56,906 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:58,272 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:38:59,773 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:01,232 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:02,750 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:04,192 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:05,630 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:07,170 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:08,607 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:10,072 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:11,459 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:11,806 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:13,357 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:13,679 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:15,340 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:16,954 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:18,164 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:19,755 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:21,206 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:22,624 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:24,043 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:25,451 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:26,916 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:28,686 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:30,503 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:31,879 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:33,731 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:35,170 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:36,777 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:37,798 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:39,614 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:41,250 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:41,838 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:43,793 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:45,405 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:46,924 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:48,429 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:49,370 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:50,976 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:52,465 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:54,130 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:55,820 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:57,644 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:39:59,021 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:40:00,308 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:40:01,561 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:40:08,390 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:40:10,644 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:40:12,784 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:40:15,125 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:40:17,165 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:40:19,252 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:41:23,247 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 03:41:25,622 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 10:58:22,631 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:00:44,279 | INFO | [AlertManager] Loaded 7596 alerts from C:\Users\ARRINI\OneDrive\Desktop\files\alerts\alerts.json
+2026-06-10 11:00:44,280 | INFO | Loaded 7596 persisted alerts from disk.
+2026-06-10 11:01:12,610 | INFO | Loading NSL-KDD train: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTrain+.txt
+2026-06-10 11:01:13,928 | INFO | [NSL-KDD train] Loaded 125973 rows × 43 columns
+2026-06-10 11:01:13,928 | INFO | Loading NSL-KDD test: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTest+.txt
+2026-06-10 11:01:14,129 | INFO | [NSL-KDD test] Loaded 22544 rows × 43 columns
+2026-06-10 11:01:14,344 | INFO | NSL-KDD ready. Train: (125973, 42) | Test: (22544, 42)
+2026-06-10 11:01:14,392 | INFO | Fitting preprocessor on 125973 samples …
+2026-06-10 11:01:14,480 | INFO | Numeric: 38 | Categorical: 3
+2026-06-10 11:03:16,860 | INFO | [Outliers] Removed 77688 (61.67%)
+2026-06-10 11:03:21,795 | INFO | [Balancing] SMOTE | Before: {np.int64(0): np.int64(23293), np.int64(1): np.int64(24992)} | After: {np.int64(0): np.int64(24992), np.int64(1): np.int64(24992)}
+2026-06-10 11:03:21,795 | INFO | X_train: (49984, 20) | X_test: (22544, 20)
+2026-06-10 11:03:21,795 | INFO | y_train: 0=24992  1=24992
+2026-06-10 11:03:22,644 | INFO | [random_forest] Acc=71.59% | Prec=97.73% | Rec=51.28% | F1=67.27% | FPR=1.58% | AUC=0.9177
+2026-06-10 11:03:22,979 | INFO | [svm] Acc=70.26% | Prec=76.77% | Rec=68.47% | F1=72.38% | FPR=27.38% | AUC=0.7357
+2026-06-10 11:03:23,488 | INFO | [mlp] Acc=75.84% | Prec=97.00% | Rec=59.39% | F1=73.67% | FPR=2.43% | AUC=0.8890
+2026-06-10 11:03:23,494 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-10 11:03:23,528 | WARNING | [AttackCLF] Not found: C:\Users\ARRINI\OneDrive\Desktop\files\models\attack_type_clf_nsl_kdd.joblib – fallback will be used.
+2026-06-10 11:03:23,545 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:03:23,545 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-10 11:03:23,608 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:06:02,616 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:06:05,667 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:06:18,245 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:06:28,888 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:06:29,261 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:06:29,512 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:06:29,664 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:06:30,351 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:06:31,595 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:06:34,339 | ERROR | Block port error: Command '['netsh', 'advfirewall', 'firewall', 'add', 'rule', 'name=BLOCK_PORT_74_TCP', 'dir=in', 'action=block', 'localport=74', 'protocol=tcp']' returned non-zero exit status 1.
+2026-06-10 11:06:34,559 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:08:54,011 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:08:57,510 | ERROR | Failed to block IP 192.168.1.11: 
+2026-06-10 11:08:57,771 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:09:08,411 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:09:10,972 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:09:13,192 | ERROR | Failed to block IP 192.168.1.100: 
+2026-06-10 11:09:13,460 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:09:27,195 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:09:32,699 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:09:34,977 | ERROR | Failed to block IP 192.168.1.11: 
+2026-06-10 11:09:35,240 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:43:28,641 | INFO | [AlertManager] Loaded 7596 alerts from C:\Users\ARRINI\OneDrive\Desktop\files\alerts\alerts.json
+2026-06-10 11:43:28,641 | INFO | Loaded 7596 persisted alerts from disk.
+2026-06-10 11:43:43,807 | INFO | Loading NSL-KDD train: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTrain+.txt
+2026-06-10 11:43:44,590 | INFO | [NSL-KDD train] Loaded 125973 rows × 43 columns
+2026-06-10 11:43:44,590 | INFO | Loading NSL-KDD test: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTest+.txt
+2026-06-10 11:43:44,765 | INFO | [NSL-KDD test] Loaded 22544 rows × 43 columns
+2026-06-10 11:43:44,940 | INFO | NSL-KDD ready. Train: (125973, 42) | Test: (22544, 42)
+2026-06-10 11:43:44,973 | INFO | Fitting preprocessor on 125973 samples …
+2026-06-10 11:43:45,057 | INFO | Numeric: 38 | Categorical: 3
+2026-06-10 11:45:30,083 | INFO | [Outliers] Removed 77688 (61.67%)
+2026-06-10 11:45:36,466 | INFO | [Balancing] SMOTE | Before: {np.int64(0): np.int64(23293), np.int64(1): np.int64(24992)} | After: {np.int64(0): np.int64(24992), np.int64(1): np.int64(24992)}
+2026-06-10 11:45:36,473 | INFO | X_train: (49984, 20) | X_test: (22544, 20)
+2026-06-10 11:45:36,473 | INFO | y_train: 0=24992  1=24992
+2026-06-10 11:45:36,971 | INFO | [random_forest] Acc=71.59% | Prec=97.73% | Rec=51.28% | F1=67.27% | FPR=1.58% | AUC=0.9177
+2026-06-10 11:45:37,052 | INFO | [svm] Acc=70.26% | Prec=76.77% | Rec=68.47% | F1=72.38% | FPR=27.38% | AUC=0.7357
+2026-06-10 11:45:37,207 | INFO | [mlp] Acc=75.84% | Prec=97.00% | Rec=59.39% | F1=73.67% | FPR=2.43% | AUC=0.8890
+2026-06-10 11:45:37,207 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-10 11:45:37,207 | WARNING | [AttackCLF] Not found: C:\Users\ARRINI\OneDrive\Desktop\files\models\attack_type_clf_nsl_kdd.joblib – fallback will be used.
+2026-06-10 11:45:37,207 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:45:37,207 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-10 11:45:37,236 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:46:10,306 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:46:22,832 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:46:23,122 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:46:25,677 | ERROR | Failed to block IP 192.168.11.1: 
+2026-06-10 11:46:25,904 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:46:31,840 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:46:34,424 | ERROR | Failed to block IP 192.168.11.1: 
+2026-06-10 11:46:34,618 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:52:59,879 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:53:14,002 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:53:18,746 | ERROR | Failed to block IP 192.168.11.1: 
+2026-06-10 11:53:19,052 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:53:24,820 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 11:53:29,022 | ERROR | Failed to block IP 192.168.11.1: 
+2026-06-10 11:53:29,418 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:01:31,257 | INFO | [AlertManager] Loaded 7596 alerts from C:\Users\ARRINI\OneDrive\Desktop\files\alerts\alerts.json
+2026-06-10 12:01:31,275 | INFO | Loaded 7596 persisted alerts from disk.
+2026-06-10 12:01:47,207 | INFO | Loading NSL-KDD train: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTrain+.txt
+2026-06-10 12:01:48,275 | INFO | [NSL-KDD train] Loaded 125973 rows × 43 columns
+2026-06-10 12:01:48,275 | INFO | Loading NSL-KDD test: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTest+.txt
+2026-06-10 12:01:48,452 | INFO | [NSL-KDD test] Loaded 22544 rows × 43 columns
+2026-06-10 12:01:48,656 | INFO | NSL-KDD ready. Train: (125973, 42) | Test: (22544, 42)
+2026-06-10 12:01:48,707 | INFO | Fitting preprocessor on 125973 samples …
+2026-06-10 12:01:48,790 | INFO | Numeric: 38 | Categorical: 3
+2026-06-10 12:03:11,531 | INFO | [Outliers] Removed 77688 (61.67%)
+2026-06-10 12:03:12,467 | INFO | [Balancing] SMOTE | Before: {np.int64(0): np.int64(23293), np.int64(1): np.int64(24992)} | After: {np.int64(0): np.int64(24992), np.int64(1): np.int64(24992)}
+2026-06-10 12:03:12,468 | INFO | X_train: (49984, 20) | X_test: (22544, 20)
+2026-06-10 12:03:12,470 | INFO | y_train: 0=24992  1=24992
+2026-06-10 12:03:12,777 | INFO | [random_forest] Acc=71.59% | Prec=97.73% | Rec=51.28% | F1=67.27% | FPR=1.58% | AUC=0.9177
+2026-06-10 12:03:12,857 | INFO | [svm] Acc=70.26% | Prec=76.77% | Rec=68.47% | F1=72.38% | FPR=27.38% | AUC=0.7357
+2026-06-10 12:03:12,972 | INFO | [mlp] Acc=75.84% | Prec=97.00% | Rec=59.39% | F1=73.67% | FPR=2.43% | AUC=0.8890
+2026-06-10 12:03:12,976 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-10 12:03:13,007 | WARNING | [AttackCLF] Not found: C:\Users\ARRINI\OneDrive\Desktop\files\models\attack_type_clf_nsl_kdd.joblib – fallback will be used.
+2026-06-10 12:03:13,007 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:03:13,007 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-10 12:03:13,023 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:03:15,902 | ERROR | Failed to block IP 192.168.11.1: 
+2026-06-10 12:03:17,642 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:03:19,371 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:03:21,158 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:03:33,976 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:03:34,221 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:03:36,348 | ERROR | Failed to block IP 192.168.1.11: 
+2026-06-10 12:03:36,539 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:03:47,182 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:03:48,811 | ERROR | Failed to block IP 192.168.1.11: 
+2026-06-10 12:03:49,054 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:03:52,132 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:03:53,976 | ERROR | Failed to block IP 192.168.1.11: 
+2026-06-10 12:03:54,221 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:08:07,577 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:10:05,263 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:10:08,003 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:10:21,252 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:10:21,536 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:10:23,524 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:10:32,453 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:10:32,709 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:10:34,702 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:10:47,129 | INFO | Loading NSL-KDD train: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTrain+.txt
+2026-06-10 12:10:47,792 | INFO | [NSL-KDD train] Loaded 125973 rows × 43 columns
+2026-06-10 12:10:47,799 | INFO | Loading NSL-KDD test: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTest+.txt
+2026-06-10 12:10:47,944 | INFO | [NSL-KDD test] Loaded 22544 rows × 43 columns
+2026-06-10 12:10:48,128 | INFO | NSL-KDD ready. Train: (125973, 42) | Test: (22544, 42)
+2026-06-10 12:10:48,164 | INFO | Fitting preprocessor on 125973 samples …
+2026-06-10 12:10:48,246 | INFO | Numeric: 38 | Categorical: 3
+2026-06-10 12:11:59,723 | INFO | [Outliers] Removed 77688 (61.67%)
+2026-06-10 12:12:00,474 | INFO | [Balancing] SMOTE | Before: {np.int64(0): np.int64(23293), np.int64(1): np.int64(24992)} | After: {np.int64(0): np.int64(24992), np.int64(1): np.int64(24992)}
+2026-06-10 12:12:00,474 | INFO | X_train: (49984, 20) | X_test: (22544, 20)
+2026-06-10 12:12:00,474 | INFO | y_train: 0=24992  1=24992
+2026-06-10 12:12:00,623 | INFO | [random_forest] Acc=71.59% | Prec=97.73% | Rec=51.28% | F1=67.27% | FPR=1.58% | AUC=0.9177
+2026-06-10 12:12:00,691 | INFO | [svm] Acc=70.26% | Prec=76.77% | Rec=68.47% | F1=72.38% | FPR=27.38% | AUC=0.7357
+2026-06-10 12:12:00,807 | INFO | [mlp] Acc=75.84% | Prec=97.00% | Rec=59.39% | F1=73.67% | FPR=2.43% | AUC=0.8890
+2026-06-10 12:12:00,808 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-10 12:12:00,810 | WARNING | [AttackCLF] Not found: C:\Users\ARRINI\OneDrive\Desktop\files\models\attack_type_clf_nsl_kdd.joblib – fallback will be used.
+2026-06-10 12:12:00,811 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:12:00,813 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-10 12:12:00,817 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:12:44,870 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:12:44,893 | INFO | [DETECTED] 192.168.1.207 - Attack: Probe
+2026-06-10 12:12:44,899 | INFO | [DETECTED] 192.168.1.152 - Attack: R2L
+2026-06-10 12:12:44,903 | INFO | [DETECTED] 192.168.1.45 - Attack: R2L
+2026-06-10 12:12:44,905 | INFO | [DETECTED] 192.168.1.28 - Attack: Probe
+2026-06-10 12:12:44,909 | INFO | [DETECTED] 192.168.1.213 - Attack: R2L
+2026-06-10 12:12:44,913 | INFO | [DETECTED] 192.168.1.110 - Attack: Probe
+2026-06-10 12:12:46,080 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:12:46,697 | ERROR | Failed to block IP 192.168.1.75: 
+2026-06-10 12:12:46,697 | INFO | [DETECTED] 192.168.1.242 - Attack: DoS
+2026-06-10 12:12:46,697 | INFO | [DETECTED] 192.168.1.63 - Attack: Probe
+2026-06-10 12:12:46,703 | INFO | [DETECTED] 192.168.1.116 - Attack: R2L
+2026-06-10 12:12:46,708 | INFO | [DETECTED] 192.168.1.94 - Attack: DoS
+2026-06-10 12:12:46,711 | INFO | [DETECTED] 192.168.1.243 - Attack: R2L
+2026-06-10 12:12:46,713 | INFO | [DETECTED] 192.168.1.13 - Attack: Probe
+2026-06-10 12:12:47,947 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:12:48,228 | INFO | [DETECTED] 192.168.1.226 - Attack: Probe
+2026-06-10 12:12:48,231 | INFO | [DETECTED] 192.168.1.47 - Attack: R2L
+2026-06-10 12:12:49,381 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:12:49,830 | ERROR | Failed to block IP 192.168.1.127: 
+2026-06-10 12:12:49,830 | INFO | [DETECTED] 192.168.1.200 - Attack: DoS
+2026-06-10 12:12:49,839 | INFO | [DETECTED] 192.168.1.121 - Attack: DoS
+2026-06-10 12:12:49,841 | INFO | [DETECTED] 192.168.1.59 - Attack: DoS
+2026-06-10 12:12:49,935 | ERROR | Failed to block IP 192.168.1.149: 
+2026-06-10 12:12:49,937 | INFO | [DETECTED] 192.168.1.234 - Attack: R2L
+2026-06-10 12:12:51,122 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:12:51,420 | INFO | [DETECTED] 192.168.1.191 - Attack: Probe
+2026-06-10 12:12:51,424 | INFO | [DETECTED] 192.168.1.90 - Attack: R2L
+2026-06-10 12:12:51,427 | INFO | [DETECTED] 192.168.1.149 - Attack: Probe
+2026-06-10 12:12:51,430 | INFO | [DETECTED] 192.168.1.209 - Attack: DoS
+2026-06-10 12:12:51,432 | INFO | [DETECTED] 192.168.1.152 - Attack: R2L
+2026-06-10 12:12:52,605 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:12:52,879 | INFO | [DETECTED] 192.168.1.1 - Attack: DoS
+2026-06-10 12:12:52,883 | INFO | [DETECTED] 192.168.1.103 - Attack: DoS
+2026-06-10 12:12:54,026 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:12:54,294 | INFO | [DETECTED] 192.168.1.83 - Attack: Probe
+2026-06-10 12:12:54,297 | INFO | [DETECTED] 192.168.1.116 - Attack: R2L
+2026-06-10 12:12:55,402 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:12:55,701 | INFO | [DETECTED] 192.168.1.251 - Attack: DoS
+2026-06-10 12:12:55,707 | INFO | [DETECTED] 192.168.1.119 - Attack: DoS
+2026-06-10 12:12:56,766 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:12:57,002 | INFO | [DETECTED] 192.168.1.71 - Attack: DoS
+2026-06-10 12:12:57,006 | INFO | [DETECTED] 192.168.1.22 - Attack: DoS
+2026-06-10 12:12:57,097 | ERROR | Failed to block IP 192.168.1.17: 
+2026-06-10 12:12:57,099 | INFO | [DETECTED] 192.168.1.30 - Attack: Probe
+2026-06-10 12:12:57,102 | INFO | [DETECTED] 192.168.1.83 - Attack: DoS
+2026-06-10 12:12:58,331 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:12:58,633 | INFO | [DETECTED] 192.168.1.145 - Attack: DoS
+2026-06-10 12:12:59,922 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:00,259 | INFO | [DETECTED] 192.168.1.110 - Attack: Probe
+2026-06-10 12:13:01,516 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:01,832 | INFO | [DETECTED] 192.168.1.170 - Attack: Probe
+2026-06-10 12:13:03,046 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:03,343 | INFO | [DETECTED] 192.168.1.16 - Attack: DoS
+2026-06-10 12:13:03,352 | INFO | [DETECTED] 192.168.1.84 - Attack: Probe
+2026-06-10 12:13:03,355 | INFO | [DETECTED] 192.168.1.188 - Attack: R2L
+2026-06-10 12:13:03,468 | ERROR | Failed to block IP 192.168.1.93: 
+2026-06-10 12:13:03,471 | INFO | [DETECTED] 192.168.1.165 - Attack: DoS
+2026-06-10 12:13:04,641 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:04,954 | INFO | [DETECTED] 192.168.1.48 - Attack: DoS
+2026-06-10 12:13:04,959 | INFO | [DETECTED] 192.168.1.101 - Attack: Probe
+2026-06-10 12:13:04,963 | INFO | [DETECTED] 192.168.1.96 - Attack: R2L
+2026-06-10 12:13:06,148 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:06,460 | INFO | [DETECTED] 192.168.1.51 - Attack: R2L
+2026-06-10 12:13:06,463 | INFO | [DETECTED] 192.168.1.113 - Attack: DoS
+2026-06-10 12:13:06,468 | INFO | [DETECTED] 192.168.1.235 - Attack: DoS
+2026-06-10 12:13:06,468 | INFO | [DETECTED] 192.168.1.65 - Attack: Probe
+2026-06-10 12:13:07,697 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:08,069 | ERROR | Failed to block IP 192.168.1.110: 
+2026-06-10 12:13:08,070 | INFO | [DETECTED] 192.168.1.68 - Attack: Probe
+2026-06-10 12:13:08,074 | INFO | [DETECTED] 192.168.1.233 - Attack: DoS
+2026-06-10 12:13:08,076 | INFO | [DETECTED] 192.168.1.109 - Attack: R2L
+2026-06-10 12:13:08,079 | INFO | [DETECTED] 192.168.1.155 - Attack: R2L
+2026-06-10 12:13:09,210 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:09,538 | INFO | [DETECTED] 192.168.1.119 - Attack: R2L
+2026-06-10 12:13:09,542 | INFO | [DETECTED] 192.168.1.131 - Attack: R2L
+2026-06-10 12:13:09,546 | INFO | [DETECTED] 192.168.1.173 - Attack: R2L
+2026-06-10 12:13:09,548 | INFO | [DETECTED] 192.168.1.229 - Attack: R2L
+2026-06-10 12:13:09,551 | INFO | [DETECTED] 192.168.1.239 - Attack: R2L
+2026-06-10 12:13:10,751 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:11,159 | ERROR | Failed to block IP 192.168.1.229: 
+2026-06-10 12:13:12,398 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:12,675 | INFO | [DETECTED] 192.168.1.114 - Attack: Probe
+2026-06-10 12:13:12,677 | INFO | [DETECTED] 192.168.1.127 - Attack: DoS
+2026-06-10 12:13:12,773 | ERROR | Failed to block IP 192.168.1.190: 
+2026-06-10 12:13:12,778 | INFO | [DETECTED] 192.168.1.18 - Attack: Probe
+2026-06-10 12:13:12,778 | INFO | [DETECTED] 192.168.1.166 - Attack: DoS
+2026-06-10 12:13:14,029 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:14,448 | ERROR | Failed to block IP 192.168.1.179: 
+2026-06-10 12:13:15,635 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:17,116 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:17,440 | INFO | [DETECTED] 192.168.1.105 - Attack: Probe
+2026-06-10 12:13:17,445 | INFO | [DETECTED] 192.168.1.22 - Attack: DoS
+2026-06-10 12:13:18,576 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:18,908 | INFO | [DETECTED] 192.168.1.196 - Attack: R2L
+2026-06-10 12:13:18,911 | INFO | [DETECTED] 192.168.1.114 - Attack: DoS
+2026-06-10 12:13:18,911 | INFO | [DETECTED] 192.168.1.245 - Attack: DoS
+2026-06-10 12:13:18,911 | INFO | [DETECTED] 192.168.1.189 - Attack: DoS
+2026-06-10 12:13:18,911 | INFO | [DETECTED] 192.168.1.49 - Attack: DoS
+2026-06-10 12:13:18,924 | INFO | [DETECTED] 192.168.1.143 - Attack: R2L
+2026-06-10 12:13:20,107 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:20,409 | INFO | [DETECTED] 192.168.1.140 - Attack: R2L
+2026-06-10 12:13:20,423 | INFO | [DETECTED] 192.168.1.135 - Attack: R2L
+2026-06-10 12:13:21,542 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:21,837 | INFO | [DETECTED] 192.168.1.243 - Attack: R2L
+2026-06-10 12:13:21,843 | INFO | [DETECTED] 192.168.1.229 - Attack: Probe
+2026-06-10 12:13:21,847 | INFO | [DETECTED] 192.168.1.181 - Attack: DoS
+2026-06-10 12:13:21,937 | ERROR | Failed to block IP 192.168.1.151: 
+2026-06-10 12:13:21,939 | INFO | [DETECTED] 192.168.1.123 - Attack: R2L
+2026-06-10 12:13:21,941 | INFO | [DETECTED] 192.168.1.69 - Attack: R2L
+2026-06-10 12:13:21,944 | INFO | [DETECTED] 192.168.1.65 - Attack: Probe
+2026-06-10 12:13:23,108 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:23,402 | INFO | [DETECTED] 192.168.1.136 - Attack: DoS
+2026-06-10 12:13:23,406 | INFO | [DETECTED] 192.168.1.42 - Attack: Probe
+2026-06-10 12:13:23,410 | INFO | [DETECTED] 192.168.1.189 - Attack: Probe
+2026-06-10 12:13:24,801 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:25,090 | INFO | [DETECTED] 192.168.1.79 - Attack: Probe
+2026-06-10 12:13:25,090 | INFO | [DETECTED] 192.168.1.215 - Attack: R2L
+2026-06-10 12:13:25,090 | INFO | [DETECTED] 192.168.1.152 - Attack: DoS
+2026-06-10 12:13:25,090 | INFO | [DETECTED] 192.168.1.3 - Attack: R2L
+2026-06-10 12:13:26,267 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:26,547 | INFO | [DETECTED] 192.168.1.21 - Attack: Probe
+2026-06-10 12:13:26,550 | INFO | [DETECTED] 192.168.1.49 - Attack: DoS
+2026-06-10 12:13:27,653 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:27,940 | INFO | [DETECTED] 192.168.1.133 - Attack: DoS
+2026-06-10 12:13:27,940 | INFO | [DETECTED] 192.168.1.220 - Attack: R2L
+2026-06-10 12:13:29,160 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:29,496 | INFO | [DETECTED] 192.168.1.134 - Attack: Probe
+2026-06-10 12:13:29,502 | INFO | [DETECTED] 192.168.1.28 - Attack: Probe
+2026-06-10 12:13:29,510 | INFO | [DETECTED] 192.168.1.83 - Attack: Probe
+2026-06-10 12:13:29,512 | INFO | [DETECTED] 192.168.1.90 - Attack: R2L
+2026-06-10 12:13:30,747 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:30,878 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:31,357 | INFO | [DETECTED] 192.168.1.102 - Attack: R2L
+2026-06-10 12:13:31,357 | INFO | [DETECTED] 192.168.1.217 - Attack: R2L
+2026-06-10 12:13:31,465 | ERROR | Failed to block IP 192.168.1.103: 
+2026-06-10 12:13:31,465 | INFO | [DETECTED] 192.168.1.220 - Attack: R2L
+2026-06-10 12:13:31,993 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:32,333 | INFO | [DETECTED] 192.168.1.48 - Attack: R2L
+2026-06-10 12:13:32,337 | INFO | [DETECTED] 192.168.1.205 - Attack: R2L
+2026-06-10 12:13:32,341 | INFO | [DETECTED] 192.168.1.67 - Attack: Probe
+2026-06-10 12:13:32,348 | INFO | [DETECTED] 192.168.1.203 - Attack: DoS
+2026-06-10 12:13:32,352 | INFO | [DETECTED] 192.168.1.71 - Attack: Probe
+2026-06-10 12:13:32,354 | INFO | [DETECTED] 192.168.1.158 - Attack: R2L
+2026-06-10 12:13:32,358 | INFO | [DETECTED] 192.168.1.119 - Attack: R2L
+2026-06-10 12:13:33,589 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:33,868 | INFO | [DETECTED] 192.168.1.26 - Attack: Probe
+2026-06-10 12:13:35,055 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:35,341 | INFO | [DETECTED] 192.168.1.222 - Attack: Probe
+2026-06-10 12:13:35,432 | ERROR | Failed to block IP 192.168.1.188: 
+2026-06-10 12:13:35,432 | INFO | [DETECTED] 192.168.1.95 - Attack: Probe
+2026-06-10 12:13:35,432 | INFO | [DETECTED] 192.168.1.34 - Attack: R2L
+2026-06-10 12:13:35,432 | INFO | [DETECTED] 192.168.1.1 - Attack: Probe
+2026-06-10 12:13:36,565 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:36,873 | INFO | [DETECTED] 192.168.1.222 - Attack: DoS
+2026-06-10 12:13:36,880 | INFO | [DETECTED] 192.168.1.35 - Attack: DoS
+2026-06-10 12:13:38,097 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:38,426 | INFO | [DETECTED] 192.168.1.224 - Attack: DoS
+2026-06-10 12:13:38,426 | INFO | [DETECTED] 192.168.1.104 - Attack: Probe
+2026-06-10 12:13:39,675 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:40,060 | ERROR | Failed to block IP 192.168.1.85: 
+2026-06-10 12:13:41,310 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:41,607 | INFO | [DETECTED] 192.168.1.173 - Attack: R2L
+2026-06-10 12:13:41,607 | INFO | [DETECTED] 192.168.1.215 - Attack: DoS
+2026-06-10 12:13:41,622 | INFO | [DETECTED] 192.168.1.232 - Attack: R2L
+2026-06-10 12:13:41,626 | INFO | [DETECTED] 192.168.1.251 - Attack: DoS
+2026-06-10 12:13:41,628 | INFO | [DETECTED] 192.168.1.200 - Attack: DoS
+2026-06-10 12:13:41,714 | ERROR | Failed to block IP 192.168.1.215: 
+2026-06-10 12:13:42,963 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:43,251 | INFO | [DETECTED] 192.168.1.5 - Attack: R2L
+2026-06-10 12:13:43,256 | INFO | [DETECTED] 192.168.1.250 - Attack: R2L
+2026-06-10 12:13:43,317 | ERROR | Failed to block IP 192.168.1.251: 
+2026-06-10 12:13:43,333 | INFO | [DETECTED] 192.168.1.60 - Attack: Probe
+2026-06-10 12:13:44,609 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:44,911 | INFO | [DETECTED] 192.168.1.148 - Attack: Probe
+2026-06-10 12:13:44,915 | INFO | [DETECTED] 192.168.1.37 - Attack: DoS
+2026-06-10 12:13:44,919 | INFO | [DETECTED] 192.168.1.192 - Attack: DoS
+2026-06-10 12:13:46,197 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:46,505 | INFO | [DETECTED] 192.168.1.208 - Attack: R2L
+2026-06-10 12:13:46,595 | ERROR | Failed to block IP 192.168.1.239: 
+2026-06-10 12:13:47,801 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:48,209 | ERROR | Failed to block IP 192.168.1.245: 
+2026-06-10 12:13:48,211 | INFO | [DETECTED] 192.168.1.139 - Attack: DoS
+2026-06-10 12:13:48,213 | INFO | [DETECTED] 192.168.1.212 - Attack: R2L
+2026-06-10 12:13:48,213 | INFO | [DETECTED] 192.168.1.243 - Attack: DoS
+2026-06-10 12:13:49,464 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:49,710 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:50,290 | INFO | [DETECTED] 192.168.1.154 - Attack: Probe
+2026-06-10 12:13:50,294 | INFO | [DETECTED] 192.168.1.218 - Attack: DoS
+2026-06-10 12:13:50,519 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:51,154 | INFO | [DETECTED] 192.168.1.72 - Attack: DoS
+2026-06-10 12:13:51,173 | INFO | [DETECTED] 192.168.1.89 - Attack: Probe
+2026-06-10 12:13:51,175 | INFO | [DETECTED] 192.168.1.79 - Attack: R2L
+2026-06-10 12:13:51,258 | ERROR | Failed to block IP 192.168.1.151: 
+2026-06-10 12:13:51,259 | INFO | [DETECTED] 192.168.1.153 - Attack: Probe
+2026-06-10 12:13:52,423 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:52,731 | INFO | [DETECTED] 192.168.1.30 - Attack: R2L
+2026-06-10 12:13:52,739 | INFO | [DETECTED] 192.168.1.113 - Attack: Probe
+2026-06-10 12:13:53,977 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:54,286 | INFO | [DETECTED] 192.168.1.85 - Attack: R2L
+2026-06-10 12:13:55,536 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:55,926 | ERROR | Failed to block IP 192.168.1.90: 
+2026-06-10 12:13:55,926 | INFO | [DETECTED] 192.168.1.137 - Attack: R2L
+2026-06-10 12:13:55,997 | ERROR | Failed to block IP 192.168.1.54: 
+2026-06-10 12:13:55,997 | INFO | [DETECTED] 192.168.1.61 - Attack: DoS
+2026-06-10 12:13:55,997 | INFO | [DETECTED] 192.168.1.176 - Attack: R2L
+2026-06-10 12:13:57,178 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:57,576 | ERROR | Failed to block IP 192.168.1.108: 
+2026-06-10 12:13:57,657 | ERROR | Failed to block IP 192.168.1.48: 
+2026-06-10 12:13:57,657 | INFO | [DETECTED] 192.168.1.4 - Attack: Probe
+2026-06-10 12:13:57,657 | INFO | [DETECTED] 192.168.1.111 - Attack: R2L
+2026-06-10 12:13:57,918 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:13:58,407 | INFO | [DETECTED] 192.168.1.174 - Attack: R2L
+2026-06-10 12:13:58,407 | INFO | [DETECTED] 192.168.1.187 - Attack: Probe
+2026-06-10 12:13:59,606 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:14:00,031 | ERROR | Failed to block IP 192.168.1.173: 
+2026-06-10 12:14:00,031 | INFO | [DETECTED] 192.168.1.117 - Attack: R2L
+2026-06-10 12:14:00,031 | INFO | [DETECTED] 192.168.1.10 - Attack: Probe
+2026-06-10 12:14:00,041 | INFO | [DETECTED] 192.168.1.86 - Attack: DoS
+2026-06-10 12:14:01,252 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:14:01,689 | ERROR | Failed to block IP 192.168.1.124: 
+2026-06-10 12:14:01,691 | INFO | [DETECTED] 192.168.1.68 - Attack: DoS
+2026-06-10 12:14:01,790 | ERROR | Failed to block IP 192.168.1.159: 
+2026-06-10 12:14:02,996 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:14:03,363 | INFO | [DETECTED] 192.168.1.154 - Attack: DoS
+2026-06-10 12:14:03,367 | INFO | [DETECTED] 192.168.1.201 - Attack: Probe
+2026-06-10 12:14:03,370 | INFO | [DETECTED] 192.168.1.152 - Attack: R2L
+2026-06-10 12:14:04,525 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:14:04,852 | INFO | [DETECTED] 192.168.1.25 - Attack: R2L
+2026-06-10 12:14:04,855 | INFO | [DETECTED] 192.168.1.6 - Attack: R2L
+2026-06-10 12:14:06,039 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:14:06,344 | INFO | [DETECTED] 192.168.1.25 - Attack: DoS
+2026-06-10 12:14:06,348 | INFO | [DETECTED] 192.168.1.141 - Attack: R2L
+2026-06-10 12:14:06,349 | INFO | [DETECTED] 192.168.1.215 - Attack: R2L
+2026-06-10 12:14:06,352 | INFO | [DETECTED] 192.168.1.97 - Attack: Probe
+2026-06-10 12:14:06,358 | INFO | [DETECTED] 192.168.1.28 - Attack: DoS
+2026-06-10 12:14:06,362 | INFO | [DETECTED] 192.168.1.21 - Attack: R2L
+2026-06-10 12:14:07,542 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:14:08,026 | INFO | [DETECTED] 192.168.1.18 - Attack: DoS
+2026-06-10 12:14:08,028 | INFO | [DETECTED] 192.168.1.198 - Attack: DoS
+2026-06-10 12:14:08,031 | INFO | [DETECTED] 192.168.1.209 - Attack: DoS
+2026-06-10 12:14:08,034 | INFO | [DETECTED] 192.168.1.23 - Attack: Probe
+2026-06-10 12:14:09,227 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:14:09,650 | INFO | [DETECTED] 192.168.1.35 - Attack: Probe
+2026-06-10 12:14:09,654 | INFO | [DETECTED] 192.168.1.135 - Attack: DoS
+2026-06-10 12:14:09,924 | ERROR | Failed to block IP 192.168.1.65: 
+2026-06-10 12:14:09,926 | INFO | [DETECTED] 192.168.1.198 - Attack: R2L
+2026-06-10 12:14:09,928 | INFO | [DETECTED] 192.168.1.153 - Attack: DoS
+2026-06-10 12:14:11,496 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:14:11,888 | INFO | [DETECTED] 192.168.1.181 - Attack: DoS
+2026-06-10 12:14:11,892 | INFO | [DETECTED] 192.168.1.31 - Attack: R2L
+2026-06-10 12:14:11,892 | INFO | [DETECTED] 192.168.1.163 - Attack: Probe
+2026-06-10 12:14:11,892 | INFO | [DETECTED] 192.168.1.165 - Attack: DoS
+2026-06-10 12:14:13,201 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 12:14:13,596 | INFO | [DETECTED] 192.168.1.23 - Attack: Probe
+2026-06-10 12:14:13,727 | ERROR | Failed to block IP 192.168.1.149: 
+2026-06-10 12:14:13,891 | ERROR | Failed to block IP 192.168.1.239: 
+2026-06-10 12:14:13,891 | INFO | [DETECTED] 192.168.1.104 - Attack: R2L
+2026-06-10 12:14:14,028 | ERROR | Failed to block IP 192.168.1.71: 
+2026-06-10 12:14:14,028 | INFO | [DETECTED] 192.168.1.163 - Attack: DoS
+2026-06-10 12:14:14,041 | INFO | [DETECTED] 192.168.1.5 - Attack: DoS
+2026-06-10 12:14:16,856 | INFO | Loading NSL-KDD train: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTrain+.txt
+2026-06-10 12:14:17,924 | INFO | [NSL-KDD train] Loaded 125973 rows × 43 columns
+2026-06-10 12:14:17,924 | INFO | Loading NSL-KDD test: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTest+.txt
+2026-06-10 12:14:18,074 | INFO | [NSL-KDD test] Loaded 22544 rows × 43 columns
+2026-06-10 12:14:18,224 | INFO | NSL-KDD ready. Train: (125973, 42) | Test: (22544, 42)
+2026-06-10 12:14:18,257 | INFO | Fitting preprocessor on 125973 samples …
+2026-06-10 12:14:18,307 | INFO | Numeric: 38 | Categorical: 3
+2026-06-10 12:15:58,455 | INFO | [Outliers] Removed 77688 (61.67%)
+2026-06-10 12:15:59,353 | INFO | [Balancing] SMOTE | Before: {np.int64(0): np.int64(23293), np.int64(1): np.int64(24992)} | After: {np.int64(0): np.int64(24992), np.int64(1): np.int64(24992)}
+2026-06-10 12:15:59,353 | INFO | X_train: (49984, 20) | X_test: (22544, 20)
+2026-06-10 12:15:59,353 | INFO | y_train: 0=24992  1=24992
+2026-06-10 14:03:27,174 | INFO | [AlertManager] Loaded 7596 alerts from C:\Users\ARRINI\OneDrive\Desktop\files\alerts\alerts.json
+2026-06-10 14:03:27,182 | INFO | Loaded 7596 persisted alerts from disk.
+2026-06-10 14:04:01,436 | INFO | Loading NSL-KDD train: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTrain+.txt
+2026-06-10 14:04:02,592 | INFO | [NSL-KDD train] Loaded 125973 rows × 43 columns
+2026-06-10 14:04:02,592 | INFO | Loading NSL-KDD test: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTest+.txt
+2026-06-10 14:04:02,946 | INFO | [NSL-KDD test] Loaded 22544 rows × 43 columns
+2026-06-10 14:04:03,344 | INFO | NSL-KDD ready. Train: (125973, 42) | Test: (22544, 42)
+2026-06-10 14:04:03,390 | INFO | Fitting preprocessor on 125973 samples …
+2026-06-10 14:04:03,482 | INFO | Numeric: 38 | Categorical: 3
+2026-06-10 14:06:00,171 | INFO | [AlertManager] Loaded 7596 alerts from C:\Users\ARRINI\OneDrive\Desktop\files\alerts\alerts.json
+2026-06-10 14:06:00,176 | INFO | Loaded 7596 persisted alerts from disk.
+2026-06-10 14:06:12,256 | INFO | [Outliers] Removed 77688 (61.67%)
+2026-06-10 14:06:14,880 | INFO | Loading NSL-KDD train: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTrain+.txt
+2026-06-10 14:06:16,053 | INFO | [Balancing] SMOTE | Before: {np.int64(0): np.int64(23293), np.int64(1): np.int64(24992)} | After: {np.int64(0): np.int64(24992), np.int64(1): np.int64(24992)}
+2026-06-10 14:06:16,063 | INFO | X_train: (49984, 20) | X_test: (22544, 20)
+2026-06-10 14:06:16,067 | INFO | y_train: 0=24992  1=24992
+2026-06-10 14:06:16,964 | INFO | [NSL-KDD train] Loaded 125973 rows × 43 columns
+2026-06-10 14:06:16,964 | INFO | Loading NSL-KDD test: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTest+.txt
+2026-06-10 14:06:17,158 | INFO | [NSL-KDD test] Loaded 22544 rows × 43 columns
+2026-06-10 14:06:17,433 | INFO | NSL-KDD ready. Train: (125973, 42) | Test: (22544, 42)
+2026-06-10 14:06:17,482 | INFO | Fitting preprocessor on 125973 samples …
+2026-06-10 14:06:17,565 | INFO | Numeric: 38 | Categorical: 3
+2026-06-10 14:08:17,681 | INFO | [AlertManager] Loaded 7596 alerts from C:\Users\ARRINI\OneDrive\Desktop\files\alerts\alerts.json
+2026-06-10 14:08:17,681 | INFO | Loaded 7596 persisted alerts from disk.
+2026-06-10 14:08:25,460 | INFO | Loading NSL-KDD train: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTrain+.txt
+2026-06-10 14:08:26,435 | INFO | [NSL-KDD train] Loaded 125973 rows × 43 columns
+2026-06-10 14:08:26,435 | INFO | Loading NSL-KDD test: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTest+.txt
+2026-06-10 14:08:26,667 | INFO | [NSL-KDD test] Loaded 22544 rows × 43 columns
+2026-06-10 14:08:26,883 | INFO | NSL-KDD ready. Train: (125973, 42) | Test: (22544, 42)
+2026-06-10 14:08:26,940 | INFO | Fitting preprocessor on 125973 samples …
+2026-06-10 14:08:27,053 | INFO | Numeric: 38 | Categorical: 3
+2026-06-10 14:09:58,489 | INFO | Loading NSL-KDD train: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTrain+.txt
+2026-06-10 14:10:00,598 | INFO | [NSL-KDD train] Loaded 125973 rows × 43 columns
+2026-06-10 14:10:00,608 | INFO | Loading NSL-KDD test: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTest+.txt
+2026-06-10 14:10:01,018 | INFO | [NSL-KDD test] Loaded 22544 rows × 43 columns
+2026-06-10 14:10:01,199 | INFO | NSL-KDD ready. Train: (125973, 42) | Test: (22544, 42)
+2026-06-10 14:10:01,243 | INFO | Fitting preprocessor on 125973 samples …
+2026-06-10 14:10:01,321 | INFO | Numeric: 38 | Categorical: 3
+2026-06-10 14:10:41,395 | INFO | [Outliers] Removed 77688 (61.67%)
+2026-06-10 14:10:52,406 | INFO | [Balancing] SMOTE | Before: {np.int64(0): np.int64(23293), np.int64(1): np.int64(24992)} | After: {np.int64(0): np.int64(24992), np.int64(1): np.int64(24992)}
+2026-06-10 14:10:52,406 | INFO | X_train: (49984, 20) | X_test: (22544, 20)
+2026-06-10 14:10:52,406 | INFO | y_train: 0=24992  1=24992
+2026-06-10 14:11:01,476 | INFO | Loading NSL-KDD train: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTrain+.txt
+2026-06-10 14:11:02,568 | INFO | [NSL-KDD train] Loaded 125973 rows × 43 columns
+2026-06-10 14:11:02,573 | INFO | Loading NSL-KDD test: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTest+.txt
+2026-06-10 14:11:02,868 | INFO | [NSL-KDD test] Loaded 22544 rows × 43 columns
+2026-06-10 14:11:03,070 | INFO | NSL-KDD ready. Train: (125973, 42) | Test: (22544, 42)
+2026-06-10 14:11:03,162 | INFO | Fitting preprocessor on 125973 samples …
+2026-06-10 14:11:03,259 | INFO | Numeric: 38 | Categorical: 3
+2026-06-10 14:12:11,651 | INFO | [Outliers] Removed 77688 (61.67%)
+2026-06-10 14:12:15,187 | INFO | [Balancing] SMOTE | Before: {np.int64(0): np.int64(23293), np.int64(1): np.int64(24992)} | After: {np.int64(0): np.int64(24992), np.int64(1): np.int64(24992)}
+2026-06-10 14:12:15,190 | INFO | X_train: (49984, 20) | X_test: (22544, 20)
+2026-06-10 14:12:15,190 | INFO | y_train: 0=24992  1=24992
+2026-06-10 14:13:03,833 | INFO | [Outliers] Removed 77688 (61.67%)
+2026-06-10 14:13:06,308 | INFO | [Balancing] SMOTE | Before: {np.int64(0): np.int64(23293), np.int64(1): np.int64(24992)} | After: {np.int64(0): np.int64(24992), np.int64(1): np.int64(24992)}
+2026-06-10 14:13:06,312 | INFO | X_train: (49984, 20) | X_test: (22544, 20)
+2026-06-10 14:13:06,315 | INFO | y_train: 0=24992  1=24992
+2026-06-10 14:13:06,782 | INFO | [random_forest] Acc=71.59% | Prec=97.73% | Rec=51.28% | F1=67.27% | FPR=1.58% | AUC=0.9177
+2026-06-10 14:13:06,891 | INFO | [svm] Acc=70.26% | Prec=76.77% | Rec=68.47% | F1=72.38% | FPR=27.38% | AUC=0.7357
+2026-06-10 14:13:07,115 | INFO | [mlp] Acc=75.84% | Prec=97.00% | Rec=59.39% | F1=73.67% | FPR=2.43% | AUC=0.8890
+2026-06-10 14:13:07,115 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-10 14:13:07,115 | WARNING | [AttackCLF] Not found: C:\Users\ARRINI\OneDrive\Desktop\files\models\attack_type_clf_nsl_kdd.joblib – fallback will be used.
+2026-06-10 14:13:07,133 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 14:13:07,135 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-10 14:13:07,139 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 14:15:07,477 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 14:15:11,285 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 14:15:22,865 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 14:15:23,253 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 14:15:27,571 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 14:15:46,810 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 14:15:47,131 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-10 14:15:51,678 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 01:54:21,710 | INFO | [AlertManager] Loaded 7596 alerts from C:\Users\ARRINI\OneDrive\Desktop\files\alerts\alerts.json
+2026-06-11 01:54:21,715 | INFO | Loaded 7596 persisted alerts from disk.
+2026-06-11 01:55:30,229 | INFO | Loading NSL-KDD train: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTrain+.txt
+2026-06-11 01:55:31,853 | INFO | [NSL-KDD train] Loaded 125973 rows × 43 columns
+2026-06-11 01:55:31,857 | INFO | Loading NSL-KDD test: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTest+.txt
+2026-06-11 01:55:32,248 | INFO | [NSL-KDD test] Loaded 22544 rows × 43 columns
+2026-06-11 01:55:32,708 | INFO | NSL-KDD ready. Train: (125973, 42) | Test: (22544, 42)
+2026-06-11 01:55:32,801 | INFO | Fitting preprocessor on 125973 samples …
+2026-06-11 01:55:32,982 | INFO | Numeric: 38 | Categorical: 3
+2026-06-11 01:58:01,916 | INFO | [Outliers] Removed 77688 (61.67%)
+2026-06-11 01:58:05,566 | INFO | [Balancing] SMOTE | Before: {np.int64(0): np.int64(23293), np.int64(1): np.int64(24992)} | After: {np.int64(0): np.int64(24992), np.int64(1): np.int64(24992)}
+2026-06-11 01:58:05,573 | INFO | X_train: (49984, 20) | X_test: (22544, 20)
+2026-06-11 01:58:05,576 | INFO | y_train: 0=24992  1=24992
+2026-06-11 01:58:06,423 | INFO | [random_forest] Acc=71.59% | Prec=97.73% | Rec=51.28% | F1=67.27% | FPR=1.58% | AUC=0.9177
+2026-06-11 01:58:06,576 | INFO | [svm] Acc=70.26% | Prec=76.77% | Rec=68.47% | F1=72.38% | FPR=27.38% | AUC=0.7357
+2026-06-11 01:58:06,937 | INFO | [mlp] Acc=75.84% | Prec=97.00% | Rec=59.39% | F1=73.67% | FPR=2.43% | AUC=0.8890
+2026-06-11 01:58:06,948 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-11 01:58:07,095 | WARNING | [AttackCLF] Not found: C:\Users\ARRINI\OneDrive\Desktop\files\models\attack_type_clf_nsl_kdd.joblib – fallback will be used.
+2026-06-11 01:58:07,104 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 01:58:07,108 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-11 01:58:07,248 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:06:11,688 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:18:27,805 | INFO | [AlertManager] Loaded 7596 alerts from C:\Users\ARRINI\OneDrive\Desktop\files\alerts\alerts.json
+2026-06-11 02:18:27,831 | INFO | Loaded 7596 persisted alerts from disk.
+2026-06-11 02:21:38,328 | INFO | Loading NSL-KDD train: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTrain+.txt
+2026-06-11 02:21:40,512 | INFO | [NSL-KDD train] Loaded 125973 rows × 43 columns
+2026-06-11 02:21:40,513 | INFO | Loading NSL-KDD test: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTest+.txt
+2026-06-11 02:21:40,816 | INFO | [NSL-KDD test] Loaded 22544 rows × 43 columns
+2026-06-11 02:21:41,239 | INFO | NSL-KDD ready. Train: (125973, 42) | Test: (22544, 42)
+2026-06-11 02:21:41,346 | INFO | Fitting preprocessor on 125973 samples …
+2026-06-11 02:21:41,483 | INFO | Numeric: 38 | Categorical: 3
+2026-06-11 02:24:02,638 | INFO | [Outliers] Removed 77688 (61.67%)
+2026-06-11 02:24:06,262 | INFO | [Balancing] SMOTE | Before: {np.int64(0): np.int64(23293), np.int64(1): np.int64(24992)} | After: {np.int64(0): np.int64(24992), np.int64(1): np.int64(24992)}
+2026-06-11 02:24:06,267 | INFO | X_train: (49984, 20) | X_test: (22544, 20)
+2026-06-11 02:24:06,268 | INFO | y_train: 0=24992  1=24992
+2026-06-11 02:24:07,023 | INFO | [random_forest] Acc=71.59% | Prec=97.73% | Rec=51.28% | F1=67.27% | FPR=1.58% | AUC=0.9177
+2026-06-11 02:24:07,161 | INFO | [svm] Acc=70.26% | Prec=76.77% | Rec=68.47% | F1=72.38% | FPR=27.38% | AUC=0.7357
+2026-06-11 02:24:07,449 | INFO | [mlp] Acc=75.84% | Prec=97.00% | Rec=59.39% | F1=73.67% | FPR=2.43% | AUC=0.8890
+2026-06-11 02:24:07,469 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-11 02:24:07,735 | WARNING | [AttackCLF] Not found: C:\Users\ARRINI\OneDrive\Desktop\files\models\attack_type_clf_nsl_kdd.joblib – fallback will be used.
+2026-06-11 02:24:07,749 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:07,750 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-11 02:24:07,989 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:18,956 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:20,817 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:23,433 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:25,893 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:28,174 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:30,722 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:33,120 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:35,322 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:37,796 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:40,427 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:42,584 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:44,820 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:46,837 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:48,891 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:51,148 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:53,350 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:55,411 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:57,449 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:24:59,593 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:02,045 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:03,963 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:06,011 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:08,023 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:10,208 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:12,358 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:14,272 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:16,355 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:18,357 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:20,290 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:22,276 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:25,739 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:27,931 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:30,329 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:32,667 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:34,748 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:36,880 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:39,117 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:41,666 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:43,732 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:45,712 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:47,752 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:49,823 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:52,146 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:54,413 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:56,568 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:57,380 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:25:57,932 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:00,507 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:02,184 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:04,453 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:05,530 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:08,048 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:10,437 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:12,674 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:14,934 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:17,131 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:19,154 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:21,398 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:24,053 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:26,104 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:28,419 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:30,615 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:32,673 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:34,514 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:36,428 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:38,330 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:40,275 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:42,462 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:44,439 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:46,417 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:48,891 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:51,595 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:54,294 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:56,917 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:26:58,684 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:00,425 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:02,199 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:04,065 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:05,958 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:07,667 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:09,333 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:11,409 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:13,677 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:15,736 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:17,632 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:19,206 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:20,823 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:22,695 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:24,635 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:26,454 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:27,921 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:29,402 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:30,847 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:32,272 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:34,171 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:37,262 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:38,791 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:40,152 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:41,624 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:43,318 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:45,269 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:47,071 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:48,735 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:50,333 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:52,055 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:53,875 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:55,747 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:57,526 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:27:59,393 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:01,511 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:03,292 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:05,230 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:07,151 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:08,950 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:10,854 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:12,776 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:14,620 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:16,563 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:18,423 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:21,405 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:26,931 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:29,550 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:32,317 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:34,447 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:36,431 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:39,297 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:41,470 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:43,435 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:45,528 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:47,373 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:49,221 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:51,152 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:52,931 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:54,505 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:56,296 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:28:58,096 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:00,208 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:02,274 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:04,160 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:05,966 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:07,864 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:09,762 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:11,581 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:13,403 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:15,218 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:17,000 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:18,757 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:20,495 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:22,250 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:24,891 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:27,483 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:29,685 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:32,064 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:34,116 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:36,634 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:38,735 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:40,817 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:42,735 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:44,475 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:46,104 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:47,956 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:50,828 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:52,986 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:55,189 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:57,263 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:29:59,702 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:01,961 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:04,164 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:06,456 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:10,065 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:12,461 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:14,707 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:16,707 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:18,936 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:20,765 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:22,624 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:24,476 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:26,343 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:28,038 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:29,941 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:31,731 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:33,617 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:35,358 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:37,116 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:38,950 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:40,666 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:42,448 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:44,346 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:47,443 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:49,495 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:51,699 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:53,739 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:55,778 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:30:57,830 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:31:00,156 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:31:02,215 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:31:05,421 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:31:12,742 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:31:33,170 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:31:40,974 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:31:42,213 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 02:50:38,608 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 03:02:07,365 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 03:03:54,624 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 03:04:10,575 | INFO | Loading NSL-KDD train: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTrain+.txt
+2026-06-11 03:04:11,324 | INFO | [NSL-KDD train] Loaded 125973 rows × 43 columns
+2026-06-11 03:04:11,333 | INFO | Loading NSL-KDD test: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTest+.txt
+2026-06-11 03:04:11,471 | INFO | [NSL-KDD test] Loaded 22544 rows × 43 columns
+2026-06-11 03:04:11,639 | INFO | NSL-KDD ready. Train: (125973, 42) | Test: (22544, 42)
+2026-06-11 03:04:11,671 | INFO | Fitting preprocessor on 125973 samples …
+2026-06-11 03:04:11,759 | INFO | Numeric: 38 | Categorical: 3
+2026-06-11 03:05:35,037 | INFO | [Outliers] Removed 77688 (61.67%)
+2026-06-11 03:05:35,958 | INFO | [Balancing] SMOTE | Before: {np.int64(0): np.int64(23293), np.int64(1): np.int64(24992)} | After: {np.int64(0): np.int64(24992), np.int64(1): np.int64(24992)}
+2026-06-11 03:05:35,958 | INFO | X_train: (49984, 20) | X_test: (22544, 20)
+2026-06-11 03:05:35,958 | INFO | y_train: 0=24992  1=24992
+2026-06-11 03:05:36,242 | INFO | [random_forest] Acc=71.59% | Prec=97.73% | Rec=51.28% | F1=67.27% | FPR=1.58% | AUC=0.9177
+2026-06-11 03:05:36,306 | INFO | [svm] Acc=70.26% | Prec=76.77% | Rec=68.47% | F1=72.38% | FPR=27.38% | AUC=0.7357
+2026-06-11 03:05:36,454 | INFO | [mlp] Acc=75.84% | Prec=97.00% | Rec=59.39% | F1=73.67% | FPR=2.43% | AUC=0.8890
+2026-06-11 03:05:36,470 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-11 03:05:36,503 | WARNING | [AttackCLF] Not found: C:\Users\ARRINI\OneDrive\Desktop\files\models\attack_type_clf_nsl_kdd.joblib – fallback will be used.
+2026-06-11 03:05:36,503 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 03:05:36,503 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-11 03:05:36,525 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 03:10:34,631 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 03:13:07,756 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 03:13:24,902 | INFO | [AlertManager] Loaded 7596 alerts from C:\Users\ARRINI\OneDrive\Desktop\files\alerts\alerts.json
+2026-06-11 03:13:24,902 | INFO | Loaded 7596 persisted alerts from disk.
+2026-06-11 08:37:50,759 | INFO | [AlertManager] Loaded 7596 alerts from C:\Users\ARRINI\OneDrive\Desktop\files\alerts\alerts.json
+2026-06-11 08:37:50,759 | INFO | Loaded 7596 persisted alerts from disk.
+2026-06-11 08:37:51,392 | INFO | Loading NSL-KDD train: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTrain+.txt
+2026-06-11 08:37:52,161 | INFO | [NSL-KDD train] Loaded 125973 rows × 43 columns
+2026-06-11 08:37:52,162 | INFO | Loading NSL-KDD test: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTest+.txt
+2026-06-11 08:37:52,300 | INFO | [NSL-KDD test] Loaded 22544 rows × 43 columns
+2026-06-11 08:37:52,543 | INFO | NSL-KDD ready. Train: (125973, 42) | Test: (22544, 42)
+2026-06-11 08:37:52,585 | INFO | Fitting preprocessor on 125973 samples …
+2026-06-11 08:37:52,661 | INFO | Numeric: 38 | Categorical: 3
+2026-06-11 08:39:41,241 | INFO | [Outliers] Removed 77688 (61.67%)
+2026-06-11 08:39:47,015 | INFO | [Balancing] SMOTE | Before: {np.int64(0): np.int64(23293), np.int64(1): np.int64(24992)} | After: {np.int64(0): np.int64(24992), np.int64(1): np.int64(24992)}
+2026-06-11 08:39:47,029 | INFO | X_train: (49984, 20) | X_test: (22544, 20)
+2026-06-11 08:39:47,029 | INFO | y_train: 0=24992  1=24992
+2026-06-11 08:39:47,645 | INFO | [random_forest] Acc=71.59% | Prec=97.73% | Rec=51.28% | F1=67.27% | FPR=1.58% | AUC=0.9177
+2026-06-11 08:39:47,744 | INFO | [svm] Acc=70.26% | Prec=76.77% | Rec=68.47% | F1=72.38% | FPR=27.38% | AUC=0.7357
+2026-06-11 08:39:47,896 | INFO | [mlp] Acc=75.84% | Prec=97.00% | Rec=59.39% | F1=73.67% | FPR=2.43% | AUC=0.8890
+2026-06-11 08:39:47,896 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-11 08:39:47,938 | WARNING | [AttackCLF] Not found: C:\Users\ARRINI\OneDrive\Desktop\files\models\attack_type_clf_nsl_kdd.joblib – fallback will be used.
+2026-06-11 08:39:47,938 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:39:47,938 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-11 08:39:47,983 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:42:58,640 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:43:17,926 | INFO | Loading NSL-KDD train: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTrain+.txt
+2026-06-11 08:43:18,609 | INFO | [NSL-KDD train] Loaded 125973 rows × 43 columns
+2026-06-11 08:43:18,609 | INFO | Loading NSL-KDD test: C:\Users\ARRINI\OneDrive\Desktop\files\data\nsl-kdd\KDDTest+.txt
+2026-06-11 08:43:18,749 | INFO | [NSL-KDD test] Loaded 22544 rows × 43 columns
+2026-06-11 08:43:18,910 | INFO | NSL-KDD ready. Train: (125973, 42) | Test: (22544, 42)
+2026-06-11 08:43:18,951 | INFO | Fitting preprocessor on 125973 samples …
+2026-06-11 08:43:19,032 | INFO | Numeric: 38 | Categorical: 3
+2026-06-11 08:44:48,059 | INFO | [Outliers] Removed 77688 (61.67%)
+2026-06-11 08:44:53,089 | INFO | [Balancing] SMOTE | Before: {np.int64(0): np.int64(23293), np.int64(1): np.int64(24992)} | After: {np.int64(0): np.int64(24992), np.int64(1): np.int64(24992)}
+2026-06-11 08:44:53,099 | INFO | X_train: (49984, 20) | X_test: (22544, 20)
+2026-06-11 08:44:53,099 | INFO | y_train: 0=24992  1=24992
+2026-06-11 08:44:53,630 | INFO | [random_forest] Acc=71.59% | Prec=97.73% | Rec=51.28% | F1=67.27% | FPR=1.58% | AUC=0.9177
+2026-06-11 08:44:53,709 | INFO | [svm] Acc=70.26% | Prec=76.77% | Rec=68.47% | F1=72.38% | FPR=27.38% | AUC=0.7357
+2026-06-11 08:44:53,851 | INFO | [mlp] Acc=75.84% | Prec=97.00% | Rec=59.39% | F1=73.67% | FPR=2.43% | AUC=0.8890
+2026-06-11 08:44:53,851 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-11 08:44:53,860 | WARNING | [AttackCLF] Not found: C:\Users\ARRINI\OneDrive\Desktop\files\models\attack_type_clf_nsl_kdd.joblib – fallback will be used.
+2026-06-11 08:44:53,860 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:44:53,860 | INFO | [SmartSelector] Initialised. Default: random_forest
+2026-06-11 08:44:53,881 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:17,772 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:19,056 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:20,423 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:22,136 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:23,487 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:24,994 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:26,413 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:27,812 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:29,182 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:30,492 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:31,774 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:33,035 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:34,302 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:35,649 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:37,084 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:38,339 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:39,590 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:40,818 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:41,498 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:43,424 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:44,866 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:46,465 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:47,877 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:49,212 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:50,461 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:51,703 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:53,021 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:54,469 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:56,023 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:57,444 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:45:58,983 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:46:00,418 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:46:01,875 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:46:03,319 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:46:04,621 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:46:05,939 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:46:07,239 | INFO | [AttackTypeClassifier] Initialized with multi-class model: No (heuristic fallback)
+2026-06-11 08:46:08,827 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-81626' coro=<WebSocketProtocol13.write_message.<locals>.wrapper() done, defined at C:\Users\ARRINI\AppData\Local\Programs\Python\Python311\Lib\site-packages\tornado\websocket.py:1111> exception=WebSocketClosedError()>
+Traceback (most recent call last):
+  File "C:\Users\ARRINI\AppData\Local\Programs\Python\Python311\Lib\site-packages\tornado\websocket.py", line 1113, in wrapper
+    await fut
+tornado.iostream.StreamClosedError: Stream is closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ARRINI\AppData\Local\Programs\Python\Python311\Lib\site-packages\tornado\websocket.py", line 1115, in wrapper
+    raise WebSocketClosedError()
+tornado.websocket.WebSocketClosedError
