@@ -1,26 +1,31 @@
-## Deployment
+# AI Sentinel: Cyber Threat Detection System
 
-The IDS can be deployed in:
+An AI-powered Intrusion Detection System (IDS)
+for detecting and classifying malicious network traffic.
 
-- Local SOC environments
-- Enterprise servers
-- Cloud virtual machines
-- Docker containers
+## Overview
 
-Supported deployment modes:
+## Key Features
 
-1. Synthetic Traffic Simulation
-2. Dataset Replay Detection
-3. Live NIC Packet Capture
-4. PCAP Analysis
+## System Architecture
 
-Requirements:
-- Python 3.11
-- Npcap (Windows)
-- TensorFlow
-- XGBoost
-- Streamlit
+## Datasets
+- NSL-KDD
+- UNSW-NB15
+- Live Network Traffic
 
-Launch:
+## Machine Learning Models
 
-streamlit run dashboard.py
+## Technologies Used
+
+## Installation
+
+## Usage
+
+## Results and Performance
+
+## Screenshots
+
+## Project Structure
+
+## Future Improvements
